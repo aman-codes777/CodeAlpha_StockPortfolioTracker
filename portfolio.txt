@@ -1,9 +1,0 @@
-Stock Portfolio
-----------------------------------------
-NFLX | Qty: 2 | Price: $650 | Total: $1300
-AAPL | Qty: 3 | Price: $180 | Total: $540
-MSFT | Qty: 1 | Price: $420 | Total: $420
-GOOGL | Qty: 2 | Price: $140 | Total: $280
-AMZN | Qty: 4 | Price: $185 | Total: $740
-----------------------------------------
-Total Investment: $3280
